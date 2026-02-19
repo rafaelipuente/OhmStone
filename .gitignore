@@ -1,0 +1,12 @@
+# Xcode
+build/
+DerivedData/
+*.xcodeproj/
+xcuserdata/
+*.xcworkspace/
+
+# OS
+.DS_Store
+
+# Screenshots (dev only)
+screenshot*.png
